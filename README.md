@@ -144,16 +144,16 @@ You move to a paid plan, or you do not. Nothing starts automatically.
 
 ## Learn more
 
-- [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
-- [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
-- [ISP Proxies](https://oxylabs.io/products/isp-proxies?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
-- [Mobile Proxies](https://oxylabs.io/products/mobile-proxies?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
-- [Static Residential Proxies](https://oxylabs.io/products/static-residential-proxies?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
-- [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
-- [Pricing](https://oxylabs.io/pricing/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
-- [Integrations and code examples](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
-- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877)
+- [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
+- [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
+- [ISP Proxies](https://oxylabs.io/products/isp-proxies?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
+- [Mobile Proxies](https://oxylabs.io/products/mobile-proxies?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
+- [Static Residential Proxies](https://oxylabs.io/products/static-residential-proxies?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
+- [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
+- [Pricing](https://oxylabs.io/pricing/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
+- [Integrations and code examples](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877)
 
 ## Contacts
 
-If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=Free-Trial-Proxies&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=free-trial-proxies&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
